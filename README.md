@@ -1,8 +1,6 @@
 # Drop.TN - Générateur de Factures
 
-Générateur de factures professionnel et local pour la marque **Drop.TN**. Créez des factures PDF prêtes à l'envoi pour vos clients en Tunisie en quelques clics.
-
-![Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
+Générateur de factures professionnel et local pour la marque **Drop.TN**. Créez des factures PDF prêtes à l'envoi pour vos clients en Tunisie en quelques 
 
 ## ✨ Caractéristiques
 
